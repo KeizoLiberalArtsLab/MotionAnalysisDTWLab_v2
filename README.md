@@ -1,0 +1,38 @@
+# Motion Analysis DTW Lab v2
+
+Visual3DのHDF5からA・Bそれぞれに複数動作を選び、群平均波形をDTW比較するブラウザーアプリです。
+
+## アプリを使う
+
+**公開URL:** https://keizoliberalartslab.github.io/MotionAnalysisDTWLab_v2/
+
+[アプリを開く](https://keizoliberalartslab.github.io/MotionAnalysisDTWLab_v2/)
+
+サインイン不要です。HDF5はブラウザー内で読み込み、サーバーへ送信しません。
+
+## ダウンロードして使う
+
+[配布用ZIPをダウンロード](https://github.com/KeizoLiberalArtsLab/MotionAnalysisDTWLab_v2/archive/refs/heads/main.zip)
+
+ZIPを展開し、`index.html`をブラウザーで開いてください。ライブラリを同梱しています。
+
+## 操作
+
+上部のLanguageメニューで日本語・English・Italianoを切り替えられます。入力した選択内容は保持されます。
+アプリ最下部の説明欄も選択言語に合わせて表示します。
+
+1. HDF5ファイルを追加します。同じファイル内・別ファイル間の比較に対応します。
+2. Workspace一覧のA・Bのチェックで、各群に動作を複数選択します。
+3. 共通信号を選び、動作ごとにEVENTと採用周期を設定します。
+4. DTWを実行します。結果CSV・設定JSONも保存できます。
+
+各周期を101点へ正規化して動作内で平均した後、各動作平均を等しい重みで群平均にまとめます。
+細線は各動作平均、帯は動作間の標本SDです。1動作のみの群はSDを0で描画します。
+タグは元ファイルの内容を表示します。元HDF5の変更・保存は行いません。
+
+## バージョン
+
+v2.3.0 — 日本語・英語・イタリア語の言語切り替えと、DTWの考え方・計算手順・参考文献をアプリ最下部に追加。
+
+このリポジトリにはアプリ配布物のみを収録しています。測定データは含みません。
+h5wasmのライセンスは[LICENSE-h5wasm.txt](LICENSE-h5wasm.txt)をご確認ください。
