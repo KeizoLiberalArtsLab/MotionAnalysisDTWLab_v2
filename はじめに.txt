@@ -1,4 +1,4 @@
-Motion Analysis DTW Lab v2 — v2.4.1
+Motion Analysis DTW Lab v2 — v2.4.2
 
 【起動】
 index.htmlをブラウザで開いてください。ライブラリ同梱の単一HTMLです。
