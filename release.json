@@ -1,7 +1,7 @@
 {
   "name": "Motion Analysis DTW Lab v2 powered by Visual3D",
-  "version": "2.4.3",
+  "version": "2.4.4",
   "standalone": true,
   "entry": "index.html",
-  "sha256": "09524c5c40a8f02dcf35d069be53f60be07898cb79262d0b0cd21e8eabfffdee"
+  "sha256": "62e3e3bbc599b28a37cb8ff890a39c85cfd563e2ac00c8b98ec3cefd58eef70c"
 }
